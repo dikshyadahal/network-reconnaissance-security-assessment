@@ -1,3 +1,5 @@
+
+
 # FTP Service Assessment
 
 ## Target
@@ -25,6 +27,20 @@ The FTP service is accessible from the Kali Linux lab machine and identifies its
 
 ## Potential Security Concern
 Traditional FTP does not encrypt login credentials or transferred data. This may expose sensitive information if used across an untrusted network.
+
+## Risk Assessment
+
+**Preliminary Risk:** Medium — requires further validation.
+
+**Reasoning:**
+- The FTP service is reachable from the Kali Linux lab machine.
+- The service identifies itself as vsFTPd 2.3.4.
+- Traditional FTP does not encrypt credentials or transferred data.
+- No login credentials or file transfers were tested.
+
+**Testing Limitation:**
+This assessment confirms service availability and its banner only. It does not confirm anonymous login, credential exposure, or a specific exploitable vulnerability.
+
 
 ## Recommended Mitigation
 - Prefer SFTP or FTPS.
