@@ -1,4 +1,4 @@
-# Network Reconnaissance & Security Assessment Lab
+x# Network Reconnaissance & Security Assessment Lab
 
 ## 1. Project Overview
 This project performs network reconnaissance and basic security assessment
@@ -22,6 +22,37 @@ All testing was conducted inside my own VMware lab.
 - Performed service version detection using Nmap.
 - Identified 23 open TCP ports.
 
+## 3.1 Nmap Port Findings
+
+The Nmap service/version scan identified the following 23 open TCP ports on the Metasploitable 2 target.
+
+| Port | Service | Detected Version |
+|---|---|---|
+| 21 | FTP | vsftpd 2.3.4 |
+| 22 | SSH | OpenSSH 4.7p1 |
+| 23 | Telnet | Linux telnetd |
+| 25 | SMTP | Postfix smtpd |
+| 53 | DNS | ISC BIND 9.4.2 |
+| 80 | HTTP | Apache 2.2.8 |
+| 111 | RPC | rpcbind 2 |
+| 139 | SMB | Samba 3.X–4.X |
+| 445 | SMB | Samba 3.X–4.X |
+| 512 | rexec | netkit-rsh rexecd |
+| 513 | rlogin | OpenBSD or Solaris rlogind |
+| 514 | tcpwrapped | Version not identified |
+| 1099 | Java RMI | GNU Classpath grmiregistry |
+| 1524 | bindshell | Metasploitable root shell |
+| 2049 | NFS | Versions 2–4 |
+| 2121 | FTP | ProFTPD 1.3.1 |
+| 3306 | MySQL | MySQL 5.0.51a |
+| 5432 | PostgreSQL | PostgreSQL 8.3.0–8.3.7 |
+| 5900 | VNC | Protocol 3.3 |
+| 6000 | X11 | Access denied |
+| 6667 | IRC | UnrealIRCd |
+| 8009 | AJP13 | Apache Jserv Protocol 1.3 |
+| 8180 | HTTP | Apache Tomcat/Coyote 1.1 |
+
+**Note:** These are Nmap service-detection observations. Only FTP, SSH, HTTP, and SMB received additional manual service checks. The remaining services were not individually assessed.
 ## 4. Service Assessment
 
 ### FTP
