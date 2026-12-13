@@ -32,6 +32,11 @@ All activities were performed within my own isolated virtual lab.
 4. Checked the HTTP response and server headers.
 5. Enumerated SMB shares and tested anonymous access.
 6. Documented observations, limitations, and recommendations.
+## Nmap Scan Evidence
+
+The following screenshot shows the Nmap service/version scan performed against the Metasploitable 2 target.
+
+![Nmap Scan Screenshot](screenshots/nmap-scan.png)
 
 ## Key Findings
 
